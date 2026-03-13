@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[letterpaper,margin=0.5in]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.0}
+
+\usepackage[
+  backend=biber,
+  autocite=superscript,
+  style=numeric-comp,
+  sorting=none,
+  doi=false,
+  isbn=false,
+  url=false,
+  eprint=false
+]{biblatex}
+\addbibresource{refs/f30.bib}
+\let\cite\autocite
+
+\title{F30 Draft}
+\author{Your Name}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\input{src/1_Introduction.tex}
+\newpage
+\input{src/2_Candidate.tex}
+\newpage
+\input{src/3_3_Training_Activities_and_Timeline.tex}
+\newpage
+\input{src/3_4_Specific_Aims.tex}
+\newpage
+\input{src/3_5_Research_Strategy.tex}
+\newpage
+\input{src/3_7_Training_in_Responsible_Conduct_of_Research.tex}
+\newpage
+\input{src/4_8_Sponsor_Commitment.tex}
+\newpage
+\input{src/4_9_Letters_of_Support.tex}
+\newpage
+\printbibliography[title={References}]
+
+\end{document}
